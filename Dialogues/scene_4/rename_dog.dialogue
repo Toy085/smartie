@@ -4,7 +4,7 @@ Kone: Det er mer, [wave]eksotisk[/wave]
 - Wolf er en fin navn
 	do Global.do_ending(2)
 	=> END
-- Hvorfor kan han ikke hete Smartie?
+- Hvorfor kan hun ikke hete Smartie?
 	do Global.change_scene("res://scenes/scene_5.tscn")
 	=> END
 => END
