@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://dn2k1my1512pd"
+path="res://.godot/imported/divorce.dialogue-0bd1f3768b6d34ce2e9a79a7f9ad922f.tres"
+
+[deps]
+
+source_file="res://Dialogues/scene_9/divorce.dialogue"
+dest_files=["res://.godot/imported/divorce.dialogue-0bd1f3768b6d34ce2e9a79a7f9ad922f.tres"]
+
+[params]
+
+defaults=true

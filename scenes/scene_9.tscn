@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://d22jqxi4pl47o"]
+
+[ext_resource type="PackedScene" uid="uid://bxy626fywo2wh" path="res://scenes/Rooms/house_interior.tscn" id="1_idomr"]
+[ext_resource type="Script" uid="uid://yf8jcohyy17j" path="res://scenes/scene_9.gd" id="1_if5us"]
+[ext_resource type="Script" uid="uid://dbs4435dsf3ry" path="res://addons/dialogue_manager/dialogue_resource.gd" id="2_hhqic"]
+[ext_resource type="Resource" uid="uid://dn2k1my1512pd" path="res://Dialogues/scene_9/divorce.dialogue" id="3_mpx51"]
+[ext_resource type="PackedScene" uid="uid://blxofw1bi3bvl" path="res://char/player/player.tscn" id="5_il0hw"]
+[ext_resource type="PackedScene" uid="uid://d2y4l136tjpqw" path="res://char/npc/wife.tscn" id="6_6ldep"]
+[ext_resource type="Script" uid="uid://cqcur1rm7433g" path="res://addons/dialogue_manager/nodes/actionable/dialogue_actionable_2d.gd" id="7_mrx3q"]
+[ext_resource type="Texture2D" uid="uid://cw78xh3fbgbyt" path="res://assets/kenney/kenney_desert-shooter-pack_1.0/PNG/Players/Tiles/tile_0000.png" id="9_1rg2n"]
+[ext_resource type="Script" uid="uid://cd3222nx3y3k5" path="res://addons/dialogue_manager/nodes/context/dialogue_state_context.gd" id="10_6qljs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_doqwu"]
+size = Vector2(17, 16)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gtxkv"]
+radius = 8.0
+
+[node name="World" type="Node2D" unique_id=1904602711]
+script = ExtResource("1_if5us")
+dialogues = Array[ExtResource("2_hhqic")]([ExtResource("3_mpx51")])
+
+[node name="HouseInterior" parent="." unique_id=748214789 instance=ExtResource("1_idomr")]
+
+[node name="Player" parent="." unique_id=1534527947 instance=ExtResource("5_il0hw")]
+position = Vector2(150, -30)
+
+[node name="Wife" parent="." unique_id=45592724 instance=ExtResource("6_6ldep")]
+position = Vector2(120, -28)
+
+[node name="DialogueActionable2D" type="Area2D" parent="Wife" unique_id=1336023181]
+position = Vector2(21, 0)
+collision_layer = 16
+collision_mask = 16
+script = ExtResource("7_mrx3q")
+metadata/_custom_type_script = "uid://cqcur1rm7433g"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wife/DialogueActionable2D" unique_id=829369470]
+position = Vector2(-8.5, 0)
+shape = SubResource("RectangleShape2D_doqwu")
+
+[node name="Dog" type="Sprite2D" parent="." unique_id=1927084229]
+position = Vector2(52, 64)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("9_1rg2n")
+flip_h = true
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Dog" unique_id=1781681516]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Dog/StaticBody2D" unique_id=1301435312]
+position = Vector2(0, 4)
+shape = SubResource("CircleShape2D_gtxkv")
+
+[node name="DialogueStateContext" type="Node" parent="." unique_id=165990154 node_paths=PackedStringArray("target")]
+script = ExtResource("10_6qljs")
+alias = "world"
+target = NodePath("..")
+metadata/_custom_type_script = "uid://cd3222nx3y3k5"
