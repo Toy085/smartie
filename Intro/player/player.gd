@@ -1,4 +1,5 @@
 extends CharacterBody3D
+class_name Player3D
 
 @export var speed: float = 5.0
 @export var mouse_sens: float = 0.25

@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://d3ikcmhovy7sb" path="res://Intro/intro_scene.gd" id="1_n5qpo"]
 [ext_resource type="PackedScene" uid="uid://djl1ua8l86r0e" path="res://Intro/player/player.tscn" id="2_yaevw"]
 [ext_resource type="AudioStream" uid="uid://xs24qgrq23ue" path="res://Intro/sfx/Intro.mp3" id="3_0xv71"]
-[ext_resource type="FontFile" uid="uid://fqw1vmemor1" path="res://fonts/ubuntu-font-family-0.83/UbuntuMono-B.ttf" id="4_4l4ql"]
+[ext_resource type="FontFile" uid="uid://b7j73tvkahcr3" path="res://fonts/ubuntu-font-family-0.83/UbuntuMono-R.ttf" id="4_4l4ql"]
 [ext_resource type="PackedScene" uid="uid://k1fk42lel0uu" path="res://Intro/assets/models/office_desk.res" id="4_lcvdj"]
 [ext_resource type="PackedScene" uid="uid://bkgu0e2u45bo4" path="res://Intro/assets/models/elevator.res" id="5_ebaqr"]
 [ext_resource type="Script" uid="uid://dhg6cb17sm8yr" path="res://Intro/assets/models/elevator.gd" id="6_xujs1"]
@@ -18,7 +18,7 @@ size = Vector2(1, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_doqwu"]
 font = ExtResource("4_4l4ql")
-font_size = 40
+font_size = 24
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g3qkn"]
 resource_name = "MI_Color_M08"
@@ -619,6 +619,50 @@ tracks/16/keys = {
 "update": 0,
 "values": [Vector3(0, 0, 0)]
 }
+tracks/17/type = "bezier"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("CanvasLayer/Skip:modulate:r")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/18/type = "bezier"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("CanvasLayer/Skip:modulate:g")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/19/type = "bezier"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("CanvasLayer/Skip:modulate:b")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/20/type = "bezier"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("CanvasLayer/Skip:modulate:a")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
 
 [sub_resource type="Animation" id="Animation_7qibn"]
 resource_name = "cutscene"
@@ -827,6 +871,50 @@ tracks/16/keys = {
 "update": 0,
 "values": [Vector3(0, 0, 0), Vector3(0, -1.5707964, 0), Vector3(0, 0, 0)]
 }
+tracks/17/type = "bezier"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("CanvasLayer/Skip:modulate:r")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 1, -0.8333334, 0, 0, 0),
+"times": PackedFloat32Array(0, 5)
+}
+tracks/18/type = "bezier"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("CanvasLayer/Skip:modulate:g")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 1, -0.8333334, 0, 0, 0),
+"times": PackedFloat32Array(0, 5)
+}
+tracks/19/type = "bezier"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("CanvasLayer/Skip:modulate:b")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 1, -0.8333334, 0, 0, 0),
+"times": PackedFloat32Array(0, 5)
+}
+tracks/20/type = "bezier"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("CanvasLayer/Skip:modulate:a")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 0, -0.8333334, 0.16666667, 0, 0),
+"times": PackedFloat32Array(0, 5)
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_4l4ql"]
 _data = {
@@ -881,7 +969,7 @@ transform = Transform3D(0.99885833, 0.04777059, 0, -0.04777059, 0.99885833, 0, 0
 omni_range = 10.0
 
 [node name="cutscene" type="Camera3D" parent="." unique_id=2085743612]
-transform = Transform3D(-0.99691683, -0.022284465, -0.07523178, 0, 0.95882046, -0.28401294, 0.07846283, -0.28313732, -0.9558644, -4.483082, 4.982551, 7.8682604)
+transform = Transform3D(-0.9969168, -0.022284465, -0.07523178, 0, 0.95882046, -0.28401294, 0.078462824, -0.28313732, -0.9558644, -4.483082, 4.982551, 7.8682604)
 current = true
 
 [node name="101_Intro" type="AudioStreamPlayer" parent="cutscene" unique_id=763436083]
@@ -911,6 +999,19 @@ offset_bottom = 11.5
 grow_horizontal = 2
 grow_vertical = 2
 text = "Stanley's Parabel"
+label_settings = SubResource("LabelSettings_doqwu")
+
+[node name="Skip" type="Label" parent="CanvasLayer" unique_id=415238768]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -228.0
+offset_top = -25.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "Press space to skip"
 label_settings = SubResource("LabelSettings_doqwu")
 
 [node name="Desks" type="Node3D" parent="." unique_id=1531404638]
