@@ -18,6 +18,6 @@ func move_dog():
 
 func setup_player():
 	player.camera_2d.limit_left = -80
-	player.camera_2d.limit_right = 80
+	player.camera_2d.limit_right = 416
 	player.camera_2d.limit_top = -208
 	player.camera_2d.limit_bottom = 128
