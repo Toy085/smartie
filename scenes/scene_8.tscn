@@ -24,8 +24,8 @@ shader_parameter/WDSize = 0.9
 shader_parameter/WDSpeed = 4.0
 shader_parameter/tiling = Vector2(0.001, 0.001)
 shader_parameter/offSetSpeed = Vector2(0.1, 0.1)
-shader_parameter/backGroundDirX = 0.005000003497380001
-shader_parameter/backGroundDirY = -0.009999997215120002
+shader_parameter/backGroundDirX = 0.00500000349738
+shader_parameter/backGroundDirY = -0.00999999721512
 
 [sub_resource type="CanvasTexture" id="CanvasTexture_ak13p"]
 

@@ -2,7 +2,8 @@
 extends Node
 
 const WHIMSICAL_CONVERSATION_HEARTFALL_GAME = preload("res://sound/music/Whimsical Conversation - Heartfall Game.mp3")
-const music_list: Array[AudioStream] = [WHIMSICAL_CONVERSATION_HEARTFALL_GAME]
+const THE_BEACH_DAY_HEARTFALL_GAME = preload("res://sound/music/The Beach (Day) - Heartfall Game.mp3")
+const music_list: Array[AudioStream] = [WHIMSICAL_CONVERSATION_HEARTFALL_GAME, THE_BEACH_DAY_HEARTFALL_GAME]
 
 var audio_music: AudioStreamPlayer = AudioStreamPlayer.new()
 

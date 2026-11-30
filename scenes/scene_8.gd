@@ -10,6 +10,7 @@ func _ready() -> void:
 	setup_player()
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	await TransitionLayer.fade(0.0).finished
+	MusicManager.play_music(MusicManager.music_list[1])
 
 func move_dog():
 	dog.flip_h = false
