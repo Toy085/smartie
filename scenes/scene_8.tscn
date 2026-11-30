@@ -8,9 +8,29 @@
 [ext_resource type="Texture2D" uid="uid://cw78xh3fbgbyt" path="res://assets/kenney/kenney_desert-shooter-pack_1.0/PNG/Players/Tiles/tile_0000.png" id="7_6xcwm"]
 [ext_resource type="Script" uid="uid://cd3222nx3y3k5" path="res://addons/dialogue_manager/nodes/context/dialogue_state_context.gd" id="8_0mfce"]
 [ext_resource type="TileSet" uid="uid://dellwslukbli8" path="res://tilesets/exterior.tres" id="8_r41sh"]
+[ext_resource type="Shader" uid="uid://vnt85mj1h03c" path="res://shaders/water.gdshader" id="9_36260"]
+[ext_resource type="Texture2D" uid="uid://b1seebu25ha7c" path="res://shaders/noiseTexture.png" id="10_tiokc"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_gtxkv"]
 radius = 8.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_doqwu"]
+shader = ExtResource("9_36260")
+shader_parameter/waterNoise = ExtResource("10_tiokc")
+shader_parameter/waterDistortionNoise = ExtResource("10_tiokc")
+shader_parameter/waterColor = Color(0.117, 0.27, 0.58, 1)
+shader_parameter/colorCorection = 0.35
+shader_parameter/distortionForce = 0.01
+shader_parameter/WDBrightness = 1.5
+shader_parameter/WDFreq = 0.6
+shader_parameter/WDSize = 0.9
+shader_parameter/WDSpeed = 4.0
+shader_parameter/tiling = Vector2(1, 1)
+shader_parameter/offSetSpeed = Vector2(0.1, 0.1)
+shader_parameter/backGroundDirX = 0.01
+shader_parameter/backGroundDirY = 0.01
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_ak13p"]
 
 [node name="World" type="Node2D" unique_id=1904602711]
 script = ExtResource("1_6ukmk")
@@ -42,3 +62,11 @@ metadata/_custom_type_script = "uid://cd3222nx3y3k5"
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1671319175]
 tile_set = ExtResource("8_r41sh")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=293464956]
+material = SubResource("ShaderMaterial_doqwu")
+offset_left = -338.0
+offset_top = 4.0
+offset_right = 393.0
+offset_bottom = 474.0
+texture = SubResource("CanvasTexture_ak13p")
