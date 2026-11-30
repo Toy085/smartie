@@ -1,3 +1,10 @@
 ~ start
-do Global.do_ending(-1)
+Kone: Wolf, kom!
+- [rop etter smartie]
+	do world.move_dog()
+- [rop etter wolf]
+	[Du kan ikke gjøre det]
+	=> start
+Kone: [ :( ]
+do Global.change_scene("res://scenes/scene_9.tscn")
 => END
