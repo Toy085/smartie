@@ -25,9 +25,11 @@ func _process(_delta: float) -> void:
 
 func move_wife(num: int):
 	if num == 0:
+		player.add_collision_exception_with(wife)
 		wife.set_target(waypoints[0].position)
 		dialogue_actionable_2d.dialogue_resource = dialogues[1]
 		await get_tree().create_timer(0.5).timeout
+		player.remove_collision_exception_with(wife)
 		player._on_dialogue_end()
 
 func toggle_image():
