@@ -1,4 +1,4 @@
-@icon("res://addons/at-icons/node2d/mountains.svg")
+@icon("res://addons/at-icons/node2d/lighthouse.svg")
 extends Node2D
 
 @export var dialogues: Array[DialogueResource]
