@@ -17,8 +17,6 @@ func _ready() -> void:
 	TransitionLayer.fade(0.0)
 
 func _process(_delta: float) -> void:
-	if Input.is_action_just_pressed("pause"):
-		get_tree().quit()
 	if not wife:
 		return
 	if wife.position.distance_to(waypoints[0].position) < 1:
