@@ -32,6 +32,12 @@ shader_parameter/backGroundDirY = -0.009999997215120002
 [sub_resource type="CircleShape2D" id="CircleShape2D_gtxkv"]
 radius = 8.0
 
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_doqwu"]
+distance = 2.0
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_tiokc"]
+b = Vector2(0, 512)
+
 [node name="World" type="Node2D" unique_id=1904602711]
 script = ExtResource("1_6ukmk")
 dialogues = Array[ExtResource("2_yple6")]([ExtResource("3_r41sh")])
@@ -78,3 +84,30 @@ script = ExtResource("8_0mfce")
 alias = "world"
 target = NodePath("..")
 metadata/_custom_type_script = "uid://cd3222nx3y3k5"
+
+[node name="World limits" type="Node2D" parent="." unique_id=815838207]
+
+[node name="Bottom" type="StaticBody2D" parent="World limits" unique_id=1033886635]
+position = Vector2(0, 88)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="World limits/Bottom" unique_id=1981077764]
+shape = SubResource("WorldBoundaryShape2D_doqwu")
+
+[node name="Left" type="StaticBody2D" parent="World limits" unique_id=95745103]
+position = Vector2(-80, -256)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="World limits/Left" unique_id=325596232]
+shape = SubResource("SegmentShape2D_tiokc")
+
+[node name="Right" type="StaticBody2D" parent="World limits" unique_id=102201697]
+position = Vector2(416, -256)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="World limits/Right" unique_id=175125015]
+shape = SubResource("SegmentShape2D_tiokc")
+
+[node name="Top" type="StaticBody2D" parent="World limits" unique_id=595252407]
+position = Vector2(425, -208)
+rotation = 1.5707964
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="World limits/Top" unique_id=789736991]
+shape = SubResource("SegmentShape2D_tiokc")
