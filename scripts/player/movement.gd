@@ -6,6 +6,7 @@ class_name Player
 @onready var action_area: Area2D = $ActionArea
 @onready var talk_delay: Timer = $TalkDelay
 @onready var hinting: AnimatedSprite2D = $hinting
+@onready var camera_2d: Camera2D = $Camera2D
 
 var in_dialouge: bool = false
 

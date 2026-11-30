@@ -65,7 +65,7 @@ one_shot = true
 [node name="Camera2D" type="Camera2D" parent="." unique_id=633505574]
 zoom = Vector2(2, 2)
 process_callback = 0
-limit_enabled = false
+limit_smoothed = true
 position_smoothing_enabled = true
 
 [node name="hinting" type="AnimatedSprite2D" parent="." unique_id=652858632]
