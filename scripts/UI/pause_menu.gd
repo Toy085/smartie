@@ -12,6 +12,8 @@ func tooglePauseMenu():
 	if paused:
 		paused = false
 		self.hide()
+		get_tree().paused = false
 	else:
 		paused = true
 		self.show()
+		get_tree().paused = true
