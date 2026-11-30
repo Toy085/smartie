@@ -11,7 +11,7 @@ var current_scene: int = 0
 var fikk_hund: bool = false
 var tell_wife: bool = false
 var force_give: bool = false
-var endings = ["Frihet?", "Same same, but different.", "Alone"]
+var endings = ["[i]Frihet?[/i]", "Same same, but different.", "Alone"]
 
 var ending: int
 
