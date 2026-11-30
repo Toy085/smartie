@@ -1,3 +1,15 @@
 ~ start
-do Global.do_ending(1)
+if Global.force_give
+	[Gi henne papirene?]
+	- Ja
+	do Global.do_ending(1)
+	=> END
+else
+	[Gi henne papirene?]
+	- Ja
+	do Global.do_ending(1)
+	=> END
+	- Nei
+	do Global.do_ending(2)
+	=> END
 => END

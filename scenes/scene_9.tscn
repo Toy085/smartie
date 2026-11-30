@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://yf8jcohyy17j" path="res://scenes/scene_9.gd" id="1_if5us"]
 [ext_resource type="Script" uid="uid://dbs4435dsf3ry" path="res://addons/dialogue_manager/dialogue_resource.gd" id="2_hhqic"]
 [ext_resource type="Resource" uid="uid://dn2k1my1512pd" path="res://Dialogues/scene_9/divorce.dialogue" id="3_mpx51"]
+[ext_resource type="Resource" uid="uid://ctvk35a0vw5tr" path="res://Dialogues/scene_9/papers.dialogue" id="3_sekhl"]
 [ext_resource type="PackedScene" uid="uid://blxofw1bi3bvl" path="res://char/player/player.tscn" id="5_il0hw"]
 [ext_resource type="PackedScene" uid="uid://d2y4l136tjpqw" path="res://char/npc/wife.tscn" id="6_6ldep"]
 [ext_resource type="Script" uid="uid://cqcur1rm7433g" path="res://addons/dialogue_manager/nodes/actionable/dialogue_actionable_2d.gd" id="7_mrx3q"]
@@ -18,21 +19,23 @@ radius = 8.0
 
 [node name="World" type="Node2D" unique_id=1904602711]
 script = ExtResource("1_if5us")
-dialogues = Array[ExtResource("2_hhqic")]([ExtResource("3_mpx51")])
+dialogues = Array[ExtResource("2_hhqic")]([ExtResource("3_sekhl")])
 
 [node name="HouseInterior" parent="." unique_id=748214789 instance=ExtResource("1_idomr")]
 
 [node name="Player" parent="." unique_id=1534527947 instance=ExtResource("5_il0hw")]
-position = Vector2(150, -30)
+position = Vector2(-54, -294)
 
 [node name="Wife" parent="." unique_id=45592724 instance=ExtResource("6_6ldep")]
-position = Vector2(120, -28)
+position = Vector2(111, -15)
 
 [node name="DialogueActionable2D" type="Area2D" parent="Wife" unique_id=1336023181]
 position = Vector2(21, 0)
 collision_layer = 16
 collision_mask = 16
 script = ExtResource("7_mrx3q")
+dialogue_resource = ExtResource("3_mpx51")
+dialogue_cue = "start"
 metadata/_custom_type_script = "uid://cqcur1rm7433g"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Wife/DialogueActionable2D" unique_id=829369470]
@@ -40,7 +43,7 @@ position = Vector2(-8.5, 0)
 shape = SubResource("RectangleShape2D_doqwu")
 
 [node name="Dog" type="Sprite2D" parent="." unique_id=1927084229]
-position = Vector2(52, 64)
+position = Vector2(-55, -45)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("9_1rg2n")
 flip_h = true
