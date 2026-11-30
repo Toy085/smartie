@@ -30,6 +30,7 @@ func _input(_event: InputEvent) -> void:
 		_101_intro.stop()
 		cutscene_player.emit_signal("animation_finished")
 		canvas_layer.hide()
+		mesh_instance_3d.hide()
 		player.camera_3d.current = true
 
 func _on_area_3d_body_entered(body: Node3D) -> void:
