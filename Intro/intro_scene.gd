@@ -5,6 +5,7 @@ extends Node3D
 @onready var audio_stream_player: AudioStreamPlayer = $"No Options/AudioStreamPlayer"
 @onready var cutscene_cam: Camera3D = $cutscene
 @onready var cutscene_player: AnimationPlayer = $CutscenePlayer
+@onready var _101_intro: AudioStreamPlayer = $"cutscene/101_Intro"
 
 var door_open: bool = false
 var done_doors: bool = false
@@ -12,7 +13,7 @@ var player: CharacterBody3D
 
 func _ready() -> void:
 	elevator.close_door()
-	var player = get_tree().get_nodes_in_group("player")[0]
+	player = get_tree().get_nodes_in_group("player")[0]
 	player.frozen = true
 	cutscene_cam.current = true
 	TransitionLayer.fade(0.0)
@@ -20,6 +21,13 @@ func _ready() -> void:
 	await cutscene_player.animation_finished
 	cutscene_cam.current = false
 	player.frozen = false
+	
+#func _input(event: InputEvent) -> void:
+	#if Input.is_action_just_pressed("ui_accept"):
+		#cutscene_player.stop(true)
+		#_101_intro.stop()
+		#cutscene_player.emit_signal("animation_finished")
+		#player.camera_3d.current = true
 
 func _on_area_3d_body_entered(body: Node3D) -> void:
 	if body in get_tree().get_nodes_in_group("player"):

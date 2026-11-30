@@ -4,6 +4,7 @@ extends CharacterBody3D
 @export var mouse_sens: float = 0.25
 
 @onready var head: Node3D = $Head
+@onready var camera_3d: Camera3D = $Head/Camera3D
 
 var lerp_speed: float = 10.0
 var dir: Vector3 = Vector3.ZERO
