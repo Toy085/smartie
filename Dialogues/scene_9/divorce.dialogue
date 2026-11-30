@@ -2,14 +2,16 @@
 if Global.force_give
 	[Gi henne papirene?]
 	- Ja
-	do Global.do_ending(1)
-	=> END
+	=> give_paper
 else
 	[Gi henne papirene?]
 	- Ja
-	do Global.do_ending(1)
-	=> END
+	=> give_paper
 	- Nei
 	do Global.do_ending(2)
 	=> END
+=> END
+
+~ give_paper
+do Global.do_ending(1)
 => END
