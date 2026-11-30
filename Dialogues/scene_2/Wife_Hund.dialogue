@@ -13,5 +13,7 @@ else
 ~ fortellHund
 Stanely: Gjett
 Kone: Hva?
+Stanely: Postmann Pat vil gi oss hunden deres.
+Kone: [ :) ]
 do Global.change_scene("res://scenes/scene_3.tscn")
 => END

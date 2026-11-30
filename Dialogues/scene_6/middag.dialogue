@@ -2,6 +2,7 @@
 Kone: Wolf er sikkelig snill.
 do world.spawn_waiter()
 Servitør: Hva skal dere ha?
+Kone: Vi skal ha [i]pain au lait[/i]
 - Velg din egen rett
 	do Global.force_give = true
 	do Global.change_scene("res://scenes/scene_7.tscn")

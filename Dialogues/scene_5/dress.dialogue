@@ -1,9 +1,10 @@
 ~ start
-Ha på den blå skjorte?
+Ha på den blå skjorten?
 - Ja
 	do Global.change_scene("res://scenes/scene_6.tscn")
 	=> END
 - Nei
 	do Global.force_give = true
+	Stanley: [Hvorfor skal han velge hva jeg har på meg?]
 	do Global.change_scene("res://scenes/scene_6.tscn")
 	=> END
