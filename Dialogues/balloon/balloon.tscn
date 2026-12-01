@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b2eh34ch78v7c"]
 
 [ext_resource type="Script" uid="uid://bpm8gv3vk7l8o" path="res://Dialogues/balloon/balloon.gd" id="1_36de5"]
+[ext_resource type="Texture2D" uid="uid://catcw15565imp" path="res://assets/kenney/kenney_ui-pack-adventure/Spritesheet/spritesheet-default.png" id="2_5x1h3"]
 [ext_resource type="PackedScene" uid="uid://ckvgyvclnwggo" path="res://addons/dialogue_manager/nodes/dialogue_label/dialogue_label.tscn" id="2_a8ve6"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd" id="3_72ixx"]
 
@@ -74,6 +75,17 @@ MarginContainer/constants/margin_left = 30
 MarginContainer/constants/margin_right = 30
 MarginContainer/constants/margin_top = 15
 PanelContainer/styles/panel = SubResource("StyleBoxFlat_qkmqt")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gp6qk"]
+atlas = ExtResource("2_5x1h3")
+region = Rect2(384, 63, 64, 65)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vyg0w"]
+texture = SubResource("AtlasTexture_gp6qk")
+texture_margin_left = 8.0
+texture_margin_top = 9.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
 
 [sub_resource type="Theme" id="Theme_hufnq"]
 RichTextLabel/font_sizes/bold_font_size = 16
@@ -149,6 +161,7 @@ grow_vertical = 0
 clip_children = 2
 layout_mode = 2
 mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_vyg0w")
 
 [node name="MarginContainer" type="MarginContainer" parent="Balloon/MarginContainer/PanelContainer" unique_id=903640783]
 layout_mode = 2
@@ -165,6 +178,7 @@ unique_name_in_owner = true
 modulate = Color(1, 1, 1, 0.501961)
 layout_mode = 2
 mouse_filter = 1
+theme_override_colors/default_color = Color(0.12955844, 0.12955847, 0.12955844, 1)
 bbcode_enabled = true
 text = "Character"
 fit_content = true
@@ -175,6 +189,7 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 theme = SubResource("Theme_hufnq")
+theme_override_colors/default_color = Color(0, 0, 0, 1)
 text = "Dialogue..."
 
 [node name="Control" type="Control" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=418507161]
@@ -184,6 +199,7 @@ size_flags_vertical = 8
 
 [node name="Progress" type="Polygon2D" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer/Control" unique_id=2091292889]
 unique_name_in_owner = true
+color = Color(0, 0, 0, 1)
 polygon = PackedVector2Array(0, 0, 10, 10, 20, 0)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer/Control" unique_id=1602634471]
