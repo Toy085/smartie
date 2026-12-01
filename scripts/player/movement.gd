@@ -7,8 +7,10 @@ class_name Player
 @onready var talk_delay: Timer = $TalkDelay
 @onready var hinting: AnimatedSprite2D = $hinting
 @onready var camera_2d: Camera2D = $Camera2D
+@onready var footsteps_player: AudioStreamPlayer2D = $FootstepsPlayer
 
 var in_dialouge: bool = false
+var footstep_timer: float = 0.0
 
 func _ready() -> void:
 	hinting.play("press")
@@ -36,7 +38,7 @@ func get_input():
 			TransitionLayer.fade(0.0)
 			return
 
-func _physics_process(_delta):
+func _physics_process(delta):
 	if in_dialouge:
 		return
 	if action_area.get_overlapping_areas().size() >0:
@@ -46,6 +48,16 @@ func _physics_process(_delta):
 		hinting.hide()
 	get_input()
 	move_and_slide()
+	if velocity.length() > 0.5:
+		footstep_timer -= delta
+		if footstep_timer <= 0.0:
+			play_footstep()
+			footstep_timer = 0.3
+	else:
+		footstep_timer = 0.0
+
+func play_footstep() -> void:
+	footsteps_player.play()
 
 func _on_dialogue_end():
 	talk_delay.start()

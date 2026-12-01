@@ -4,6 +4,11 @@
 [ext_resource type="Script" uid="uid://ksk8yevyx4s8" path="res://scripts/player/movement.gd" id="1_tklbj"]
 [ext_resource type="Texture2D" uid="uid://bvhcowo8xjgr3" path="res://char/player/hinting/up.tres" id="3_03psx"]
 [ext_resource type="Texture2D" uid="uid://ftpifnnukydf" path="res://char/player/hinting/down.tres" id="4_t5dkt"]
+[ext_resource type="AudioStream" uid="uid://upy5cbnjgart" path="res://sound/sfx/kenney_impact-sounds/Audio/footstep_wood_000.ogg" id="5_n0ddy"]
+[ext_resource type="AudioStream" uid="uid://dyjnny7h2yki2" path="res://sound/sfx/kenney_impact-sounds/Audio/footstep_wood_001.ogg" id="6_vyg0w"]
+[ext_resource type="AudioStream" uid="uid://rc8h1lil2nva" path="res://sound/sfx/kenney_impact-sounds/Audio/footstep_wood_002.ogg" id="7_gp6qk"]
+[ext_resource type="AudioStream" uid="uid://bhq4gqwic82vy" path="res://sound/sfx/kenney_impact-sounds/Audio/footstep_wood_003.ogg" id="8_10mro"]
+[ext_resource type="AudioStream" uid="uid://df5d1wt5qkm1j" path="res://sound/sfx/kenney_impact-sounds/Audio/footstep_wood_004.ogg" id="9_s8hnw"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_doqwu"]
 animations = [{
@@ -42,6 +47,15 @@ animations = [{
 "speed": 2.0
 }]
 
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_03psx"]
+random_pitch = 1.0293022
+streams_count = 5
+stream_0/stream = ExtResource("5_n0ddy")
+stream_1/stream = ExtResource("6_vyg0w")
+stream_2/stream = ExtResource("7_gp6qk")
+stream_3/stream = ExtResource("8_10mro")
+stream_4/stream = ExtResource("9_s8hnw")
+
 [node name="Player" type="CharacterBody2D" unique_id=1534527947 groups=["player"]]
 script = ExtResource("1_tklbj")
 
@@ -75,3 +89,6 @@ scale = Vector2(0.5769231, 0.5769231)
 sprite_frames = SubResource("SpriteFrames_m15cp")
 animation = &"press"
 frame_progress = 0.14874034
+
+[node name="FootstepsPlayer" type="AudioStreamPlayer2D" parent="." unique_id=85871689]
+stream = SubResource("AudioStreamRandomizer_03psx")
