@@ -1261,9 +1261,9 @@ size = Vector3(9.5, 3.7600002, 8.5)
 material = ExtResource("7_0xv71")
 
 [node name="Door" type="CSGBox3D" parent="Room" unique_id=1562096387]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.8125, -4.375)
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.6887207, -4.375)
 operation = 2
-size = Vector3(1.25, 2.375, 0.29000062)
+size = Vector3(1.25, 2.1274414, 0.29000062)
 material = ExtResource("7_0xv71")
 
 [node name="Doors" type="Node3D" parent="." unique_id=1196713410]
