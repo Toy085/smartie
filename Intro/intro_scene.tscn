@@ -101,7 +101,7 @@ ambient_light_energy = 0.0
 glow_enabled = true
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_doqwu"]
-size = Vector3(0.25047302, 0.41467285, 2.5734863)
+size = Vector3(2, 0.5, 3)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_srabn"]
 resource_name = "Brushed metal"
@@ -969,7 +969,7 @@ transform = Transform3D(0.99885833, 0.04777059, 0, -0.04777059, 0.99885833, 0, 0
 omni_range = 10.0
 
 [node name="cutscene" type="Camera3D" parent="." unique_id=2085743612]
-transform = Transform3D(-0.9969168, -0.022284465, -0.07523178, 0, 0.95882046, -0.28401294, 0.078462824, -0.28313732, -0.9558644, -4.483082, 4.982551, 7.8682604)
+transform = Transform3D(-0.99691665, -0.022284465, -0.07523178, 0, 0.95882046, -0.28401294, 0.07846282, -0.28313732, -0.9558644, -4.483082, 4.982551, 7.8682604)
 current = true
 
 [node name="101_Intro" type="AudioStreamPlayer" parent="cutscene" unique_id=763436083]
@@ -998,7 +998,7 @@ offset_right = 66.0
 offset_bottom = 11.5
 grow_horizontal = 2
 grow_vertical = 2
-text = "Stanley's Parabel"
+text = "Stanleys Lignelse"
 label_settings = SubResource("LabelSettings_doqwu")
 
 [node name="Skip" type="Label" parent="CanvasLayer" unique_id=415238768]
@@ -1236,7 +1236,7 @@ script = ExtResource("6_xujs1")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5268652, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Elevator/doorSensor" unique_id=2125465825]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.65254235, 1.2833183, -0.09729004)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4109094, 1.2833183, 0.12310791)
 shape = SubResource("BoxShape3D_doqwu")
 
 [node name="Area3D" type="Area3D" parent="Elevator" unique_id=777308369]
