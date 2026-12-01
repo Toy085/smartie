@@ -78,12 +78,12 @@ PanelContainer/styles/panel = SubResource("StyleBoxFlat_qkmqt")
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gp6qk"]
 atlas = ExtResource("2_5x1h3")
-region = Rect2(384, 63, 64, 65)
+region = Rect2(384, 64, 64, 64)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vyg0w"]
 texture = SubResource("AtlasTexture_gp6qk")
 texture_margin_left = 8.0
-texture_margin_top = 9.0
+texture_margin_top = 8.0
 texture_margin_right = 8.0
 texture_margin_bottom = 8.0
 
@@ -201,6 +201,7 @@ size_flags_vertical = 8
 unique_name_in_owner = true
 color = Color(0, 0, 0, 1)
 polygon = PackedVector2Array(0, 0, 10, 10, 20, 0)
+uv = PackedVector2Array(0, 0, 10, 10, 20, 0)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer/Control" unique_id=1602634471]
 libraries/ = SubResource("AnimationLibrary_1337t")
