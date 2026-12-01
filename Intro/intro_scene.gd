@@ -1,6 +1,5 @@
 extends Node3D
 
-@onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var elevator: Node3D = $Elevator
 @onready var audio_stream_player: AudioStreamPlayer = $"No Options/AudioStreamPlayer"
 @onready var cutscene_cam: Camera3D = $cutscene

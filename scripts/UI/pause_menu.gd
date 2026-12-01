@@ -8,7 +8,7 @@ var current_mouse = Input.MOUSE_MODE_CAPTURED
 func _ready() -> void:
 	hide()
 
-func _input(event: InputEvent) -> void:
+func _input(_event: InputEvent) -> void:
 	if Input.is_action_just_pressed("pause"):
 		tooglePauseMenu()
 

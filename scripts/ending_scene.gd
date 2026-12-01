@@ -1,6 +1,5 @@
 extends Control
 
-@onready var bgm_player: AudioStreamPlayer = $BGM_player
 @onready var rich_text_label: RichTextLabel = $RichTextLabel
 @onready var ending_text: RichTextLabel = $EndingText
 
