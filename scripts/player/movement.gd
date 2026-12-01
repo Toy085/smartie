@@ -40,6 +40,7 @@ func get_input():
 
 func _physics_process(delta):
 	if in_dialouge:
+		hinting.hide()
 		return
 	if action_area.get_overlapping_areas().size() >0:
 		hinting.show()
