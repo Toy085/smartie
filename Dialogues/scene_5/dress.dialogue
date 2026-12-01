@@ -1,6 +1,6 @@
 ~ start
 Ha på den blå skjorten?
-- Ja
+- Ja, den er mye finere.
 	do Global.change_scene("res://scenes/scene_6.tscn")
 	=> END
 - Nei

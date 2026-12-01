@@ -1,10 +1,9 @@
 ~ start
+[Gi henne papirene?]
 if Global.force_give
-	[Gi henne papirene?]
 	- Ja
 	=> give_paper
 else
-	[Gi henne papirene?]
 	- Ja
 	=> give_paper
 	- Nei

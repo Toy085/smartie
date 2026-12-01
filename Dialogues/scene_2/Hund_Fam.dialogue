@@ -5,7 +5,10 @@ Postmann Pat: Skilsmisse, sykdommer og sånt.
 Postmann Pat: Det har ført til at vi kan ikke lenger ta være på hunden vår.
 Postmann Pat: Så vi tenkte at kanskje dere vil ha en hund.
 - Hvilken hundrase er den?
-	Det er en [i]Welsh springer spaniel.[/i]
+	Postmann Pat: Det er en [i]Welsh springer spaniel.[/i]
+- Vi kan ikke ta være på en hund akkuratt nå.
+	Postmann Pat: Det gjør fint, vi kan finne noen andre.
+	do Global.do_ending(3)
 Postmann Pat: Så?
 - Vi kan ta den imot.
 	do Global.tell_wife = true

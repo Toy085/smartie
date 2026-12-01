@@ -1,6 +1,6 @@
 ~ start
-Kone: STANLEY!
-Kone: Vi må dra om 10 minutter
+Kone: [tornado radius=5.0 freq=10.0 connected=0]STANLEY![/tornado]
+Kone: Vi må dra om 10 minutter.
 Kone: Gå og ta på deg den [color=blue]blå[/color] skjorten.
 Kone: Den er mye finere enn det du har på nå.
 do world.wear_shirt()

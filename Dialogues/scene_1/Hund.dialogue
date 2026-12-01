@@ -6,39 +6,39 @@ do MusicManager.play_music(MusicManager.music_list[0])
 Kone: Er den ikke sikkelig søt?
 Kone: Kan vi få en [rainbow freq=1.0 sat=0.8 val=0.8 speed=1.0]Welsh springer spaniel[/rainbow]?
 - Jo, men skal vi virkelig få en hund?
-	Kone: Kom igjen, [wave]please[/wave]
-	- Nei, vi skal ikke få en hund
+	Kone: Kom igjen, [wave]please.[/wave]
+	- Nei, vi skal ikke få en hund.
 		%2
 			do world.toggle_image()
 			do Global.change_scene("res://scenes/scene_2.tscn")
 			=> END
 		%
 			=> ingen_hund
-	- Ok, la meg ringe oppdretteren
+	- Ok, la meg ringe oppdretteren.
 		Kone: Yayyy!
 		=> faa_Hund
 - Nei, vi trenger ikke en hund.
-	Kone: Kom igjen, please
+	Kone: Kom igjen, please.
 	- Nei
 		=> ingen_hund
-	- La meg få tenke over dette
-		Kone: Ok
+	- La meg få tenke over dette.
+		Kone: Ok.
 		do world.toggle_image()
 		do Global.change_scene("res://scenes/scene_2.tscn")
 		=> END
 - Det er en god idea.
 	Stanley: Har du nummeret til oppdretteren?
-	Kone: Yep, det er [tornado radius=2.0 freq=5.0 connected=1][fade start=1 length=8]412 34 567[/fade][/tornado]
+	Kone: Yep, det er [tornado radius=2.0 freq=5.0 connected=1][fade start=1 length=8]412 34 567[/fade][/tornado].
 	=> faa_Hund
 
 ~ faa_Hund
 do world.toggle_image()
-Stanley: Hallo, dette er Stanley
+Stanley: Hallo, dette er Stanley.
 Stanley: Har dere en [i]Welsh springer spaniel[/i]?
 Oppdretteren: Beklager Stanley, vi har ikke den.
-Oppdretteren: Welsh springer spaniel er faktisk vårt…
-Oppdretteren: Vi kan godt sette deg på ventelista hvis du vil.
-Stanley: [[Gjør det|Gjerne]]
+Oppdretteren: Welsh springer spaniel er faktisk vårt mest oppsøkte hundrase.
+Oppdretteren: Vi kan godt sette deg på ventelista hvis du vil, men den er ganske lang.
+Stanley: [[Gjør det.|Gjerne.]]
 do Global.change_scene("res://scenes/scene_2.tscn")
 => END
 

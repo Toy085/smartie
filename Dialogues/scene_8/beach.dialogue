@@ -3,6 +3,10 @@ Kone: Wolf, kom!
 - [rop etter smartie]
 	do world.move_dog()
 - [rop etter wolf]
+	if Global.wolf_not_smartie:
+		do world.move_dog()
+		do Global.change_scene("res://scenes/scene_9.tscn")
+		=> END
 	[Du kan ikke gjøre det]
 	=> start
 Kone: [ :( ]
