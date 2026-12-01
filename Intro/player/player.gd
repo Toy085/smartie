@@ -6,10 +6,12 @@ class_name Player3D
 
 @onready var head: Node3D = $Head
 @onready var camera_3d: Camera3D = $Head/Camera3D
+@onready var footsteps_player: AudioStreamPlayer3D = $FootstepsPlayer
 
 var lerp_speed: float = 10.0
 var dir: Vector3 = Vector3.ZERO
 var frozen: bool = false
+var footstep_timer: float = 0.0
 
 func _ready():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
@@ -38,3 +40,14 @@ func _physics_process(delta: float) -> void:
 		velocity.z = move_toward(velocity.z, 0, speed)
 
 	move_and_slide()
+	
+	if velocity.length() > 0.5:
+		footstep_timer -= delta
+		if footstep_timer <= 0.0:
+			play_footstep()
+			footstep_timer = 0.4
+	else:
+		footstep_timer = 0.1
+
+func play_footstep() -> void:
+	footsteps_player.play()

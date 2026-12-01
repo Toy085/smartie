@@ -1,9 +1,23 @@
 [gd_scene format=3 uid="uid://djl1ua8l86r0e"]
 
 [ext_resource type="Script" uid="uid://dywgb1e266i66" path="res://Intro/player/player.gd" id="1_hyu55"]
+[ext_resource type="AudioStream" uid="uid://w81r4jn24h7g" path="res://sound/sfx/kenney_impact-sounds/Audio/footstep_concrete_000.ogg" id="2_yx7re"]
+[ext_resource type="AudioStream" uid="uid://budr8kyejs3mw" path="res://sound/sfx/kenney_impact-sounds/Audio/footstep_concrete_001.ogg" id="3_1e2pi"]
+[ext_resource type="AudioStream" uid="uid://e1v5ov6a6jgc" path="res://sound/sfx/kenney_impact-sounds/Audio/footstep_concrete_002.ogg" id="4_1dhgg"]
+[ext_resource type="AudioStream" uid="uid://bio4njevnel55" path="res://sound/sfx/kenney_impact-sounds/Audio/footstep_concrete_003.ogg" id="5_dh7as"]
+[ext_resource type="AudioStream" uid="uid://dn3l6veqov6ll" path="res://sound/sfx/kenney_impact-sounds/Audio/footstep_concrete_004.ogg" id="6_7cdqf"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_doqwu"]
 height = 1.8
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_doqwu"]
+random_pitch = 1.0293022
+streams_count = 5
+stream_0/stream = ExtResource("2_yx7re")
+stream_1/stream = ExtResource("3_1e2pi")
+stream_2/stream = ExtResource("4_1dhgg")
+stream_3/stream = ExtResource("5_dh7as")
+stream_4/stream = ExtResource("6_7cdqf")
 
 [node name="Player" type="CharacterBody3D" unique_id=898371085]
 script = ExtResource("1_hyu55")
@@ -15,3 +29,8 @@ shape = SubResource("CapsuleShape3D_doqwu")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 
 [node name="Camera3D" type="Camera3D" parent="Head" unique_id=60760754]
+
+[node name="FootstepsPlayer" type="AudioStreamPlayer3D" parent="." unique_id=791497656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.9033635, 0)
+stream = SubResource("AudioStreamRandomizer_doqwu")
+volume_db = 5.0
