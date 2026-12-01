@@ -5,7 +5,6 @@
 [node name="Control" type="CanvasLayer" unique_id=1602516940]
 process_mode = 3
 layer = 3
-visible = false
 script = ExtResource("1_ltd3m")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1988814129]
@@ -18,18 +17,25 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 1)
 
-[node name="ResumeButton" type="Button" parent="." unique_id=1691205098]
-anchors_preset = 8
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1463964371]
+anchors_preset = 13
 anchor_left = 0.5
-anchor_top = 0.5
 anchor_right = 0.5
-anchor_bottom = 0.5
+anchor_bottom = 1.0
 offset_left = -35.0
-offset_top = -15.5
 offset_right = 35.0
-offset_bottom = 15.5
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="ResumeButton" type="Button" parent="VBoxContainer" unique_id=1691205098]
+layout_mode = 2
 text = "Resume"
 
-[connection signal="pressed" from="ResumeButton" to="." method="tooglePauseMenu"]
+[node name="QuitButton" type="Button" parent="VBoxContainer" unique_id=34867733]
+layout_mode = 2
+text = "Quit"
+
+[connection signal="pressed" from="VBoxContainer/ResumeButton" to="." method="tooglePauseMenu"]
+[connection signal="pressed" from="VBoxContainer/QuitButton" to="." method="quit"]
