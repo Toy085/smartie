@@ -969,7 +969,7 @@ transform = Transform3D(0.99885833, 0.04777059, 0, -0.04777059, 0.99885833, 0, 0
 omni_range = 10.0
 
 [node name="cutscene" type="Camera3D" parent="." unique_id=2085743612]
-transform = Transform3D(-0.9969164, -0.022284465, -0.07523178, 0, 0.95882046, -0.28401294, 0.0784628, -0.28313732, -0.9558644, -4.483082, 4.982551, 7.8682604)
+transform = Transform3D(-0.99691635, -0.022284465, -0.07523178, 0, 0.95882046, -0.28401294, 0.078462794, -0.28313732, -0.9558644, -4.483082, 4.982551, 7.8682604)
 current = true
 
 [node name="101_Intro" type="AudioStreamPlayer" parent="cutscene" unique_id=763436083]
@@ -1229,7 +1229,7 @@ shape = SubResource("BoxShape3D_m15cp")
 environment = SubResource("Environment_doqwu")
 
 [node name="Elevator" parent="." unique_id=2022597922 instance=ExtResource("5_ebaqr")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.9582253, 0, -31.053211)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.9183607, 0.22152126, -31.053211)
 script = ExtResource("6_xujs1")
 
 [node name="doorSensor" type="Area3D" parent="Elevator" unique_id=1835926348]
