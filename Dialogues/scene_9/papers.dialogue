@@ -2,5 +2,5 @@
 [Du holder noen papirer]
 [Det er på tide å si det]
 if Global.force_give
-	[nok er nok] #remove???
+	[nok er nok]
 => END

@@ -2,7 +2,7 @@
 Stanley: [i]Smartie[/i], kom here
 do world.move_dog()
 Kone: Hun heter [wave]Wolf[/wave].
-- Nei, [i]Smartie[/i] er hennes navn.
+- Nei, Smartie er hennes navn.
 	do Global.force_give = true
 	do Global.change_scene("res://scenes/scene_8.tscn")
 	=> END
