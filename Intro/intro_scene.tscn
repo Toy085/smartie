@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://djl1ua8l86r0e" path="res://Intro/player/player.tscn" id="2_yaevw"]
 [ext_resource type="AudioStream" uid="uid://xs24qgrq23ue" path="res://Intro/sfx/Intro.mp3" id="3_0xv71"]
 [ext_resource type="FontFile" uid="uid://b7j73tvkahcr3" path="res://fonts/ubuntu-font-family-0.83/UbuntuMono-R.ttf" id="4_4l4ql"]
+[ext_resource type="FontFile" uid="uid://yqxrfvogma78" path="res://fonts/ubuntu-font-family-0.83/Ubuntu-B.ttf" id="4_er6rx"]
 [ext_resource type="PackedScene" uid="uid://k1fk42lel0uu" path="res://Intro/assets/models/office_desk.res" id="4_lcvdj"]
 [ext_resource type="PackedScene" uid="uid://bkgu0e2u45bo4" path="res://Intro/assets/models/elevator.res" id="5_ebaqr"]
 [ext_resource type="Script" uid="uid://dhg6cb17sm8yr" path="res://Intro/assets/models/elevator.gd" id="6_xujs1"]
@@ -15,6 +16,12 @@ size = Vector3(1, 0, 1)
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_lcvdj"]
 size = Vector2(1, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_xpygp"]
+font = ExtResource("4_er6rx")
+font_size = 34
+shadow_size = 0
+shadow_color = Color(0, 0, 0, 0.31764707)
 
 [sub_resource type="LabelSettings" id="LabelSettings_doqwu"]
 font = ExtResource("4_4l4ql")
@@ -969,7 +976,7 @@ transform = Transform3D(0.99885833, 0.04777059, 0, -0.04777059, 0.99885833, 0, 0
 omni_range = 10.0
 
 [node name="cutscene" type="Camera3D" parent="." unique_id=2085743612]
-transform = Transform3D(-0.99691635, -0.022284465, -0.07523178, 0, 0.95882046, -0.28401294, 0.078462794, -0.28313732, -0.9558644, -4.483082, 4.982551, 7.8682604)
+transform = Transform3D(-0.9969163, -0.022284465, -0.07523178, 0, 0.95882046, -0.28401294, 0.07846279, -0.28313732, -0.9558644, -4.483082, 4.982551, 7.8682604)
 current = true
 
 [node name="101_Intro" type="AudioStreamPlayer" parent="cutscene" unique_id=763436083]
@@ -999,7 +1006,7 @@ offset_bottom = 11.5
 grow_horizontal = 2
 grow_vertical = 2
 text = "Stanleys Lignelse"
-label_settings = SubResource("LabelSettings_doqwu")
+label_settings = SubResource("LabelSettings_xpygp")
 
 [node name="Skip" type="Label" parent="CanvasLayer" unique_id=415238768]
 anchors_preset = 3
