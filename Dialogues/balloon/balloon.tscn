@@ -227,6 +227,7 @@ response_template = NodePath("ResponseExample")
 auto_focus_first_item = false
 
 [node name="ResponseExample" type="Button" parent="Balloon/CenterContainer/ResponsesMenu" unique_id=1446810977]
+custom_minimum_size = Vector2(225, 0)
 layout_mode = 2
 theme = SubResource("Theme_5x1h3")
 text = "Response example"
