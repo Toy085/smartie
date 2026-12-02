@@ -17,6 +17,9 @@ radius = 8.0
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b5uwh"]
 size = Vector2(78, 13)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_doqwu"]
+size = Vector2(32, 16)
+
 [node name="World" type="Node2D" unique_id=1904602711]
 script = ExtResource("1_mgkls")
 dialogues = Array[ExtResource("2_olxyb")]([ExtResource("3_b5uwh")])
@@ -59,3 +62,11 @@ metadata/_custom_type_script = "uid://cqcur1rm7433g"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DialogueActionable2D" unique_id=140675647]
 position = Vector2(-7, 3.5)
 shape = SubResource("RectangleShape2D_b5uwh")
+
+[node name="ExitArea" type="Area2D" parent="." unique_id=1414601933]
+position = Vector2(32, 24)
+collision_layer = 16
+collision_mask = 16
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExitArea" unique_id=1064849232]
+shape = SubResource("RectangleShape2D_doqwu")

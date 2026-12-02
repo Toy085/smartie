@@ -12,6 +12,8 @@ class_name Player
 var in_dialouge: bool = false
 var footstep_timer: float = 0.0
 
+signal action
+
 func _ready() -> void:
 	hinting.play("press")
 
@@ -37,6 +39,8 @@ func get_input():
 			actionables[0].move_to(self)
 			TransitionLayer.fade(0.0)
 			return
+		
+		emit_signal("action")
 
 func _physics_process(delta):
 	if in_dialouge:
