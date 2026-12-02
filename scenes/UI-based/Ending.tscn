@@ -357,7 +357,8 @@ The Beach (Day) - Heartfall Game
 Whimsical Conversation - Heartfall Game
 A Tale of Three Lives (Credits Theme) - Heartfall Game
 The Stanley Parable
-"
+[font_size=22]SFX:[/font_size]
+Kenney"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -371,7 +372,9 @@ grow_horizontal = 2
 grow_vertical = 2
 bbcode_enabled = true
 text = "[font_size=24]Intro VO:[/font_size]
-The Stanley Parable"
+The Stanley Parable
+[font_size=22]UI:[/font_size]
+Kenney"
 horizontal_alignment = 1
 vertical_alignment = 1
 
