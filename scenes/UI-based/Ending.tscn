@@ -276,6 +276,7 @@ horizontal_alignment = 1
 
 [node name="MPlayer" type="AudioStreamPlayer" parent="." unique_id=547703208]
 stream = ExtResource("2_qntb2")
+bus = &"Music"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=845696757]
 libraries/ = SubResource("AnimationLibrary_y53q4")
