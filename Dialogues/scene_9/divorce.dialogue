@@ -3,7 +3,7 @@
 - Ja 
 	do Global.do_ending(1)
 	=> END
-- Nei [if Global.force_give /]
+- Nei [if not Global.force_give /]
 	do Global.do_ending(2)
 	=> END
 => END
