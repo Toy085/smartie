@@ -27,3 +27,6 @@ func tooglePauseMenu():
 
 func quit():
 	get_tree().quit()
+
+func _on_save_button_pressed() -> void:
+	Global.save_game(Global.current_save_slot)
