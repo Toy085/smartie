@@ -37,6 +37,10 @@ func save_game(slot: int = 0) -> void:
 	var data := Save.new()
 	data.current_scene = current_scene
 	data.fikk_hund = fikk_hund
+	data.tell_wife = tell_wife
+	data.force_give = force_give
+	data.wolf_not_smartie = wolf_not_smartie
+	data.ending = ending
 	
 	ResourceSaver.save(data, get_save(slot))
 
@@ -47,6 +51,11 @@ func load_game(slot: int = 0) -> void:
 	var data := ResourceLoader.load(get_save(slot)) as Save
 	if data:
 		current_scene = data.current_scene
+		fikk_hund = data.fikk_hund
+		tell_wife = data.tell_wife
+		force_give = data.force_give
+		wolf_not_smartie = data.wolf_not_smartie
+		ending = data.ending
 
 func delete_save(slot: int = 0) -> void:
 	if FileAccess.file_exists(get_save(slot)):
