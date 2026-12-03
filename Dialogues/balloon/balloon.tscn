@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://catcw15565imp" path="res://assets/kenney/kenney_ui-pack-adventure/Spritesheet/spritesheet-default.png" id="2_5x1h3"]
 [ext_resource type="PackedScene" uid="uid://ckvgyvclnwggo" path="res://addons/dialogue_manager/nodes/dialogue_label/dialogue_label.tscn" id="2_a8ve6"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd" id="3_72ixx"]
+[ext_resource type="AudioStream" uid="uid://doa7jcap5wae" path="res://sound/sfx/kenney_impact-sounds/Audio/impactGeneric_light_000.ogg" id="5_ls2lh"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_spyqn"]
 content_margin_left = 20.0
@@ -273,6 +274,7 @@ size_flags_vertical = 3
 theme = SubResource("Theme_hufnq")
 theme_override_colors/default_color = Color(0, 0, 0, 1)
 text = "Dialogue..."
+seconds_per_step = 0.04
 
 [node name="Control" type="Control" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=418507161]
 custom_minimum_size = Vector2(20, 10)
@@ -320,5 +322,10 @@ unique_name_in_owner = true
 [node name="DrawAnimationPlayer" type="AnimationPlayer" parent="." unique_id=1793072914]
 libraries/ = SubResource("AnimationLibrary_4ryri")
 
+[node name="TalkSound" type="AudioStreamPlayer" parent="." unique_id=2037544675]
+stream = ExtResource("5_ls2lh")
+volume_db = -10.0
+
 [connection signal="gui_input" from="Balloon" to="." method="_on_balloon_gui_input"]
+[connection signal="spoke" from="Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/DialogueLabel" to="." method="_on_dialogue_label_spoke"]
 [connection signal="response_selected" from="Balloon/CenterContainer/ResponsesMenu" to="." method="_on_responses_menu_response_selected"]

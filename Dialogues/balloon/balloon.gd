@@ -73,6 +73,9 @@ var mutation_cooldown: Timer = Timer.new()
 ## Animations used for showing and hiding dialogue.
 @onready var draw_animation_player: AnimationPlayer = $DrawAnimationPlayer
 
+## Talk sound
+@onready var talk_sound: AudioStreamPlayer = $TalkSound
+
 func _ready() -> void:
 	balloon.hide()
 	Engine.get_singleton("DialogueManager").mutated.connect(_on_mutated)
@@ -222,3 +225,9 @@ func _on_responses_menu_response_selected(response: DialogueResponse) -> void:
 
 
 #endregion
+
+
+func _on_dialogue_label_spoke(letter: String, letter_index: int, speed: float) -> void:
+	if not letter in [".", "?", "!", " "]:
+		talk_sound.pitch_scale = randf_range(0.9, 1.1)
+		talk_sound.play()
