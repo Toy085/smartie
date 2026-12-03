@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://cd3222nx3y3k5" path="res://addons/dialogue_manager/nodes/context/dialogue_state_context.gd" id="3_fcso5"]
 
 [node name="TransitionLayer" type="CanvasLayer" unique_id=1522782753]
+layer = 3
 script = ExtResource("1_ealvc")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=45343006]

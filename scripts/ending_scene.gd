@@ -10,7 +10,7 @@ func _ready() -> void:
 	rich_text_label.text = "Ending: %s" % Global.ending
 	ending_text.text = Global.endings[Global.ending -1]
 	MusicManager.stop_music()
-	await TransitionLayer.fade(0.0, 5.0).finished
+	await TransitionLayer.fade(0.0, 4.0).finished
 	started = true
 	animation_player.play("end_cutscene")
 
