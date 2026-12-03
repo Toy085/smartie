@@ -1,4 +1,5 @@
 ~ start
+do MusicManager.play_music(MusicManager.music_list[2])
 Postmann Pat: Hi, Stanley!
 Postmann Pat: Tusen takk for at dere tar hunden vår.
 Postmann Pat: Det var vanskelig å finne noen som kunne.

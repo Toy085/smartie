@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bdw24yqqu5bw4"
+path="res://.godot/imported/LEMMiNO - Melancholy (BGM) - LEMMiNO Music.mp3-c3b98877915ca152b4269839e18223b6.mp3str"
+
+[deps]
+
+source_file="res://sound/music/LEMMiNO - Melancholy (BGM) - LEMMiNO Music.mp3"
+dest_files=["res://.godot/imported/LEMMiNO - Melancholy (BGM) - LEMMiNO Music.mp3-c3b98877915ca152b4269839e18223b6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -3,7 +3,8 @@ extends Node
 
 const WHIMSICAL_CONVERSATION_HEARTFALL_GAME = preload("res://sound/music/Whimsical Conversation - Heartfall Game.mp3")
 const THE_BEACH_DAY_HEARTFALL_GAME = preload("res://sound/music/The Beach (Day) - Heartfall Game.mp3")
-const music_list: Array[AudioStream] = [WHIMSICAL_CONVERSATION_HEARTFALL_GAME, THE_BEACH_DAY_HEARTFALL_GAME]
+const LEMMINO_MELANCHOLY_BGM_LEMMINO_MUSIC = preload("res://sound/music/LEMMiNO - Melancholy (BGM) - LEMMiNO Music.mp3")
+const music_list: Array[AudioStream] = [WHIMSICAL_CONVERSATION_HEARTFALL_GAME, THE_BEACH_DAY_HEARTFALL_GAME, LEMMINO_MELANCHOLY_BGM_LEMMINO_MUSIC]
 
 var audio_music: AudioStreamPlayer = AudioStreamPlayer.new()
 
