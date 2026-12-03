@@ -374,7 +374,9 @@ bbcode_enabled = true
 text = "[font_size=24]Intro VO:[/font_size]
 The Stanley Parable
 [font_size=22]UI:[/font_size]
-Kenney"
+Kenney
+[font_size=22]Dialogue Manager 4:[/font_size]
+Nathan Hoad"
 horizontal_alignment = 1
 vertical_alignment = 1
 
