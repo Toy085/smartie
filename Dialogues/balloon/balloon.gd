@@ -1,7 +1,6 @@
 extends CanvasLayer
 ## A basic dialogue balloon for use with Dialogue Manager.
 
-
 ## The dialogue resource
 @export var dialogue_resource: DialogueResource
 
@@ -45,6 +44,7 @@ var dialogue_line: DialogueLine:
 			apply_dialogue_line()
 		else:
 			# The dialogue has finished so close the balloon
+			await draw_animation_player.animation_finished
 			if owner == null:
 				queue_free()
 			else:
@@ -70,6 +70,8 @@ var mutation_cooldown: Timer = Timer.new()
 ## Indicator to show that player can progress dialogue.
 @onready var progress: Polygon2D = %Progress
 
+## Animations used for showing and hiding dialogue.
+@onready var draw_animation_player: AnimationPlayer = $DrawAnimationPlayer
 
 func _ready() -> void:
 	balloon.hide()
@@ -120,6 +122,7 @@ func start(with_dialogue_resource: DialogueResource = null, cue: String = "", ex
 		start_from_cue = cue
 	dialogue_line = await dialogue_resource.get_next_dialogue_line(start_from_cue, temporary_game_states)
 	show()
+	draw_animation_player.play("draw_on")
 
 
 ## Apply any changes to the balloon given a new [DialogueLine].
@@ -180,6 +183,8 @@ func next(next_id: String) -> void:
 func _on_mutation_cooldown_timeout() -> void:
 	if will_hide_balloon:
 		will_hide_balloon = false
+		draw_animation_player.play("draw_off")
+		await draw_animation_player.animation_finished
 		balloon.hide()
 
 

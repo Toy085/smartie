@@ -132,6 +132,88 @@ _data = {
 
 [sub_resource type="Theme" id="Theme_5x1h3"]
 
+[sub_resource type="Animation" id="Animation_5x1h3"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Balloon/MarginContainer:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Balloon/MarginContainer:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(184, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_4ryri"]
+resource_name = "draw_off"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Balloon/MarginContainer:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(0, 0, 0, 0.16666667, 0, 0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Balloon/MarginContainer:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(2, 2, 0),
+"points": PackedFloat32Array(184, 0, 0, 0.16666667, -29.333334, 170, -0.054936245, 4, 0.053564165, -3.9000964, 360, -0.07798058, 14.5, 0.26666665, -5.5),
+"times": PackedFloat32Array(0, 0.2, 1)
+}
+
+[sub_resource type="Animation" id="Animation_ls2lh"]
+resource_name = "draw_on"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Balloon/MarginContainer:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(0, 0, 0, 0.16666667, 0, 0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Balloon/MarginContainer:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(2, 0, 0),
+"points": PackedFloat32Array(360, 0, 0, 0.16666667, -29.333334, 170, -0.25, 0, 0.078397095, -1.5, 184, -0.08826959, 4.5, 0.26666665, -5.5),
+"times": PackedFloat32Array(0, 0.8, 1)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4ryri"]
+_data = {
+&"RESET": SubResource("Animation_5x1h3"),
+&"draw_off": SubResource("Animation_4ryri"),
+&"draw_on": SubResource("Animation_ls2lh")
+}
+
 [node name="ExampleBalloon" type="CanvasLayer" unique_id=38036521]
 layer = 2
 script = ExtResource("1_36de5")
@@ -234,6 +316,9 @@ text = "Response example"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1162558754]
 unique_name_in_owner = true
+
+[node name="DrawAnimationPlayer" type="AnimationPlayer" parent="." unique_id=1793072914]
+libraries/ = SubResource("AnimationLibrary_4ryri")
 
 [connection signal="gui_input" from="Balloon" to="." method="_on_balloon_gui_input"]
 [connection signal="response_selected" from="Balloon/CenterContainer/ResponsesMenu" to="." method="_on_responses_menu_response_selected"]
