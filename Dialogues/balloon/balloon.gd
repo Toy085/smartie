@@ -44,8 +44,9 @@ var dialogue_line: DialogueLine:
 			apply_dialogue_line()
 		else:
 			# The dialogue has finished so close the balloon
-			await draw_animation_player.animation_finished
 			if owner == null:
+				if draw_animation_player.is_playing():
+					await draw_animation_player.animation_finished
 				queue_free()
 			else:
 				hide()
