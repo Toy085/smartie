@@ -7,15 +7,25 @@
 [ext_resource type="FontFile" uid="uid://yqxrfvogma78" path="res://fonts/ubuntu-font-family-0.83/Ubuntu-B.ttf" id="4_er6rx"]
 [ext_resource type="PackedScene" uid="uid://k1fk42lel0uu" path="res://Intro/assets/models/office_desk.res" id="4_lcvdj"]
 [ext_resource type="PackedScene" uid="uid://bkgu0e2u45bo4" path="res://Intro/assets/models/elevator.res" id="5_ebaqr"]
+[ext_resource type="Shader" uid="uid://ch0ib43eew81k" path="res://shaders/crt.gdshader" id="6_1pni1"]
 [ext_resource type="Script" uid="uid://dhg6cb17sm8yr" path="res://Intro/assets/models/elevator.gd" id="6_xujs1"]
 [ext_resource type="Material" path="res://addons/csg_blockout/res/materials/mat_grid_light.tres" id="7_0xv71"]
 [ext_resource type="AudioStream" uid="uid://dpfnd3qwxr54m" path="res://Intro/sfx/1-35. Two Doors.wav" id="8_7qibn"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_oxqbs"]
-size = Vector3(1, 0, 1)
-
-[sub_resource type="PlaneMesh" id="PlaneMesh_lcvdj"]
-size = Vector2(1, 1)
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_er6rx"]
+shader = ExtResource("6_1pni1")
+shader_parameter/curvature = 0.12
+shader_parameter/scanline_strength = 0.35
+shader_parameter/scanline_count = 360.0
+shader_parameter/scanline_speed = 0.0
+shader_parameter/mask_strength = 0.2
+shader_parameter/mask_size = 3.0
+shader_parameter/chroma_offset = 1.0
+shader_parameter/vignette_strength = 0.6
+shader_parameter/brightness = 1.15
+shader_parameter/flicker = 0.02
+shader_parameter/noise_amount = 0.03
+shader_parameter/border_color = Color(0, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_xpygp"]
 font = ExtResource("4_er6rx")
@@ -26,6 +36,12 @@ shadow_color = Color(0, 0, 0, 0.31764707)
 [sub_resource type="LabelSettings" id="LabelSettings_doqwu"]
 font = ExtResource("4_4l4ql")
 font_size = 24
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oxqbs"]
+size = Vector3(1, 0, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_lcvdj"]
+size = Vector2(1, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g3qkn"]
 resource_name = "MI_Color_M08"
@@ -670,6 +686,18 @@ tracks/20/keys = {
 "points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
 "times": PackedFloat32Array(0)
 }
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("CRT shader:visible")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
 
 [sub_resource type="Animation" id="Animation_7qibn"]
 resource_name = "cutscene"
@@ -765,7 +793,7 @@ tracks/7/path = NodePath("cam2:current")
 tracks/7/interp = 1
 tracks/7/loop_wrap = true
 tracks/7/keys = {
-"times": PackedFloat32Array(13, 26.04152, 36.7, 66, 73),
+"times": PackedFloat32Array(13, 26.04, 36.7, 66, 73),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1),
 "update": 1,
 "values": [true, true, true, true, true]
@@ -922,6 +950,18 @@ tracks/20/keys = {
 "points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 0, -0.8333334, 0.16666667, 0, 0),
 "times": PackedFloat32Array(0, 5)
 }
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("CRT shader:visible")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0, 20.68, 26.04),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_4l4ql"]
 _data = {
@@ -933,6 +973,55 @@ _data = {
 
 [node name="IntroScene" type="Node3D" unique_id=772025566]
 script = ExtResource("1_n5qpo")
+
+[node name="CRT shader" type="ColorRect" parent="." unique_id=1711917742]
+visible = false
+material = SubResource("ShaderMaterial_er6rx")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=665051421]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1232836385]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1739780236]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -66.0
+offset_top = -11.5
+offset_right = 66.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Stanleys Lignelse"
+label_settings = SubResource("LabelSettings_xpygp")
+
+[node name="Skip" type="Label" parent="CanvasLayer" unique_id=415238768]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -228.0
+offset_top = -25.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "Press space to skip"
+label_settings = SubResource("LabelSettings_doqwu")
 
 [node name="roof" type="StaticBody3D" parent="." unique_id=176341638]
 transform = Transform3D(-49.999996, 4.3711384e-06, 0, -4.3711384e-06, -49.999996, 0, 0, 0, 50, 0, 4, -17.060762)
@@ -976,50 +1065,11 @@ transform = Transform3D(0.99885833, 0.04777059, 0, -0.04777059, 0.99885833, 0, 0
 omni_range = 10.0
 
 [node name="cutscene" type="Camera3D" parent="." unique_id=2085743612]
-transform = Transform3D(-0.9969163, -0.022284465, -0.07523178, 0, 0.95882046, -0.28401294, 0.07846279, -0.28313732, -0.9558644, -4.483082, 4.982551, 7.8682604)
+transform = Transform3D(-0.99691623, -0.022284465, -0.07523178, 0, 0.95882046, -0.28401294, 0.07846279, -0.28313732, -0.9558644, -4.483082, 4.982551, 7.8682604)
 current = true
 
 [node name="101_Intro" type="AudioStreamPlayer" parent="cutscene" unique_id=763436083]
 stream = ExtResource("3_0xv71")
-
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=665051421]
-
-[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1232836385]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0, 0, 0, 1)
-
-[node name="Label" type="Label" parent="CanvasLayer" unique_id=1739780236]
-modulate = Color(1, 1, 1, 0)
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -66.0
-offset_top = -11.5
-offset_right = 66.0
-offset_bottom = 11.5
-grow_horizontal = 2
-grow_vertical = 2
-text = "Stanleys Lignelse"
-label_settings = SubResource("LabelSettings_xpygp")
-
-[node name="Skip" type="Label" parent="CanvasLayer" unique_id=415238768]
-anchors_preset = 3
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -228.0
-offset_top = -25.0
-grow_horizontal = 0
-grow_vertical = 0
-text = "Press space to skip"
-label_settings = SubResource("LabelSettings_doqwu")
 
 [node name="Desks" type="Node3D" parent="." unique_id=1531404638]
 

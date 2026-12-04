@@ -7,6 +7,7 @@ extends Node3D
 @onready var _101_intro: AudioStreamPlayer = $"cutscene/101_Intro"
 @onready var canvas_layer: CanvasLayer = $CanvasLayer
 @onready var mesh_instance_3d: MeshInstance3D = $MeshInstance3D
+@onready var crt_shader: ColorRect = $"CRT shader"
 
 var door_open: bool = false
 var done_doors: bool = false
@@ -31,6 +32,7 @@ func _input(_event: InputEvent) -> void:
 		cutscene_player.emit_signal("animation_finished")
 		canvas_layer.hide()
 		mesh_instance_3d.hide()
+		crt_shader.visible = false
 		player.camera_3d.current = true
 
 func _on_area_3d_body_entered(body: Node3D) -> void:
