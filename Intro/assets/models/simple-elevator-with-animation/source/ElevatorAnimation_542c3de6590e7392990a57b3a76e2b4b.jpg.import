@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://clsxbdiug0kqw"
 path.s3tc="res://.godot/imported/ElevatorAnimation_542c3de6590e7392990a57b3a76e2b4b.jpg-624771119da2ca48060fbd17164e28f8.s3tc.ctex"
+path.etc2="res://.godot/imported/ElevatorAnimation_542c3de6590e7392990a57b3a76e2b4b.jpg-624771119da2ca48060fbd17164e28f8.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://Intro/assets/models/simple-elevator-with-animation/source/ElevatorAnimation_542c3de6590e7392990a57b3a76e2b4b.jpg"
-dest_files=["res://.godot/imported/ElevatorAnimation_542c3de6590e7392990a57b3a76e2b4b.jpg-624771119da2ca48060fbd17164e28f8.s3tc.ctex"]
+dest_files=["res://.godot/imported/ElevatorAnimation_542c3de6590e7392990a57b3a76e2b4b.jpg-624771119da2ca48060fbd17164e28f8.s3tc.ctex", "res://.godot/imported/ElevatorAnimation_542c3de6590e7392990a57b3a76e2b4b.jpg-624771119da2ca48060fbd17164e28f8.etc2.ctex"]
 
 [params]
 
