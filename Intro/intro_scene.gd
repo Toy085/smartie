@@ -17,7 +17,7 @@ func _ready() -> void:
 	player = get_tree().get_nodes_in_group("player")[0]
 	player.frozen = true
 	cutscene_cam.current = true
-	TransitionLayer.fade(0.0)
+	TransitionLayer.fade(0.0, 1.0, false)
 	cutscene_player.play("cutscene")
 	await cutscene_player.animation_finished
 	player.camera_3d.current = true

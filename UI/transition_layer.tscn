@@ -23,3 +23,6 @@ script = ExtResource("3_fcso5")
 alias = "TransitionLayer"
 target = NodePath("..")
 metadata/_custom_type_script = "uid://cd3222nx3y3k5"
+
+[node name="TransitionSFX" type="AudioStreamPlayer" parent="." unique_id=1265642885]
+bus = &"SFX"
