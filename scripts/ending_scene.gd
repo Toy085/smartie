@@ -13,6 +13,8 @@ func _ready() -> void:
 	await TransitionLayer.fade(0.0, 4.0, false).finished
 	started = true
 	animation_player.play("end_cutscene")
+	await animation_player.animation_finished
+	Global.change_scene("res://scenes/UI-based/MainMenu.tscn")
 
 func _input(_event: InputEvent) -> void:
 	if Input.is_action_just_pressed("ui_accept"):

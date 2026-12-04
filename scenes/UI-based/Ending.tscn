@@ -117,7 +117,7 @@ tracks/8/keys = {
 
 [sub_resource type="Animation" id="Animation_qntb2"]
 resource_name = "end_cutscene"
-length = 75.76667
+length = 149.5333
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
