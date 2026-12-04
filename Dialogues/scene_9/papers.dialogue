@@ -1,4 +1,5 @@
 ~ start
+do MusicManager.play_music(MusicManager.music_list[3])
 [Du holder noen papirer]
 [Det er på tide å si det]
 if Global.force_give
