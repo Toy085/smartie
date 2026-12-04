@@ -14,16 +14,14 @@ func _input(_event: InputEvent) -> void:
 
 func tooglePauseMenu():
 	if paused:
-		paused = false
 		Input.set_mouse_mode(current_mouse)
-		self.hide()
-		get_tree().paused = false
 	else:
-		paused = true
 		current_mouse = Input.mouse_mode
 		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
-		self.show()
-		get_tree().paused = true
+	
+	paused = not paused
+	self.visible = paused
+	get_tree().paused = paused
 
 func quit():
 	get_tree().quit()
