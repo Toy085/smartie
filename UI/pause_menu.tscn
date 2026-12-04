@@ -41,6 +41,7 @@ layout_mode = 2
 text = "Settings"
 
 [node name="SaveButton" type="Button" parent="VBoxContainer" unique_id=585270194]
+visible = false
 layout_mode = 2
 text = "Save"
 
