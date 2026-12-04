@@ -13,6 +13,7 @@ var done_doors: bool = false
 var player: Player3D
 
 func _ready() -> void:
+	MusicManager.stop_music()
 	elevator.close_door()
 	player = get_tree().get_nodes_in_group("player")[0]
 	player.frozen = true
