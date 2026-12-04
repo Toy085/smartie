@@ -14,7 +14,7 @@ config/name="smartie"
 run/main_scene="uid://dcxuclwnyrs2f"
 config/features=PackedStringArray("4.7")
 boot_splash/show_image=false
-config/icon="uid://s2i0pvsjtq0r"
+config/icon="res://icon.svg"
 
 [autoload]
 
