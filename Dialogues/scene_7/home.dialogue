@@ -1,12 +1,12 @@
 ~ start
-Stanley: [i]Smartie[/i], kom here
+Stanley: [i]Smartie[/i], kom here.
 do world.move_dog()
 Kone: Hun heter [wave]Wolf[/wave].
 - Nei, Smartie er hennes navn.
 	do Global.force_give = true
 	do Global.change_scene("res://scenes/scene_8.tscn")
 	=> END
-- Beklager, Wolf
+- Beklager, Wolf.
 	do Global.wolf_not_smartie = true
 	do Global.change_scene("res://scenes/scene_8.tscn")
 	=> END
