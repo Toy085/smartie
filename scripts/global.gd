@@ -1,8 +1,6 @@
 @icon ("res://addons/at-icons/node/globe.svg")
 extends Node
 
-const END = preload("uid://duusmjvxluagm")
-
 const SAVE_PATH := "user://"
 
 var current_save_slot: int = 0
