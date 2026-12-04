@@ -2,6 +2,8 @@
 extends CanvasLayer
 class_name Pause
 
+@onready var settings_panel: Panel = $SettingsPanel
+
 var paused: bool = false
 var current_mouse = Input.MOUSE_MODE_CAPTURED
 
@@ -28,3 +30,9 @@ func quit():
 
 func _on_save_button_pressed() -> void:
 	Global.save_game(Global.current_save_slot)
+
+func _on_settings_button_pressed() -> void:
+	settings_panel.show()
+
+func _on_back_button_pressed() -> void:
+	settings_panel.hide()

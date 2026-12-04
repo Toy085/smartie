@@ -2,6 +2,9 @@
 
 [ext_resource type="Script" uid="uid://bdfmr2popeixl" path="res://scripts/UI/pause_menu.gd" id="1_ltd3m"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_doqwu"]
+bg_color = Color(0, 0, 0, 1)
+
 [node name="Control" type="CanvasLayer" unique_id=1602516940]
 process_mode = 3
 layer = 3
@@ -33,6 +36,10 @@ alignment = 1
 layout_mode = 2
 text = "Resume"
 
+[node name="SettingsButton" type="Button" parent="VBoxContainer" unique_id=49827030]
+layout_mode = 2
+text = "Settings"
+
 [node name="SaveButton" type="Button" parent="VBoxContainer" unique_id=585270194]
 layout_mode = 2
 text = "Save"
@@ -41,6 +48,31 @@ text = "Save"
 layout_mode = 2
 text = "Quit"
 
+[node name="SettingsPanel" type="Panel" parent="." unique_id=1407486524]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_doqwu")
+
+[node name="BackButton" type="Button" parent="SettingsPanel" unique_id=138075355]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -22.0
+offset_top = -31.0
+offset_right = 22.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Back"
+
 [connection signal="pressed" from="VBoxContainer/ResumeButton" to="." method="tooglePauseMenu"]
+[connection signal="pressed" from="VBoxContainer/SettingsButton" to="." method="_on_settings_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/SaveButton" to="." method="_on_save_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/QuitButton" to="." method="quit"]
+[connection signal="pressed" from="SettingsPanel/BackButton" to="." method="_on_back_button_pressed"]
